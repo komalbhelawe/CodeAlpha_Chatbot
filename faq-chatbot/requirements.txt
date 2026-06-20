@@ -1,0 +1,7 @@
+Flask==3.0.3
+nltk==3.9.1
+scikit-learn==1.5.1
+numpy==2.0.2
+pandas==2.2.2
+Werkzeug==3.0.3
+

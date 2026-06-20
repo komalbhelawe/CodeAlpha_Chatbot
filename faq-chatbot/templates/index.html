@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ Chatbot Assistant</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body class="bg-body">
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav">
+    <div class="container">
+      <a class="navbar-brand" href="/">FAQ Assistant</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="/chatbot">Chatbot</a></li>
+          <li class="nav-item"><a class="nav-link" href="/about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="/contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="/admin">Admin</a></li>
+          <li class="nav-item ms-lg-2">
+            <button class="btn btn-sm btn-outline-light" id="themeToggle" type="button">Dark Mode</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container py-5">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <div class="badge ai-badge mb-3">AI-Powered FAQ Matching</div>
+          <h1 class="display-5 fw-bold">Ask questions. Get instant, accurate FAQ answers.</h1>
+          <p class="lead text-muted mt-3">
+            FAQ Chatbot Assistant uses NLP preprocessing (NLTK) and TF-IDF cosine similarity
+            to match your question with the most relevant FAQ from our knowledge base.
+          </p>
+          <div class="d-flex gap-3 mt-4">
+            <a href="/chatbot" class="btn btn-primary btn-lg">Get Started</a>
+            <a href="/about" class="btn btn-outline-primary btn-lg">How it works</a>
+          </div>
+          <div class="mt-4 small text-muted">Responsive • Dark mode • Admin dashboard • Analytics</div>
+        </div>
+        <div class="col-lg-5">
+          <div class="glass-card p-4">
+            <div class="typing-demo" aria-hidden="true">
+              <div class="dot dot1"></div>
+              <div class="dot dot2"></div>
+              <div class="dot dot3"></div>
+            </div>
+            <div class="mt-3">
+              <div class="chat-preview">
+                <div class="bubble user">How do I reset my password?</div>
+                <div class="bubble bot">Click “Forgot Password”… then follow the email instructions.</div>
+                <div class="bubble bot hint">Try asking something like “What is your return policy?”</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section class="mt-5" aria-label="Features">
+        <div class="row g-3">
+          <div class="col-md-4"><div class="feature-card glass-card"><div class="feature-icon">🧠</div><h5 class="mt-2">NLP Preprocessing</h5><p class="text-muted">Lowercase, punctuation removal, stopword filtering, tokenization and lemmatization.</p></div></div>
+          <div class="col-md-4"><div class="feature-card glass-card"><div class="feature-icon">🔎</div><h5 class="mt-2">Similarity Engine</h5><p class="text-muted">TF-IDF cosine similarity finds the best FAQ answer above a confidence threshold.</p></div></div>
+          <div class="col-md-4"><div class="feature-card glass-card"><div class="feature-icon">📊</div><h5 class="mt-2">Analytics</h5><p class="text-muted">Track total questions, most asked, unanswered and accuracy % for improvements.</p></div></div>
+        </div>
+      </section>
+    </div>
+  </header>
+
+  <footer class="py-4 text-center text-muted">© {{ year }} FAQ Chatbot Assistant</footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+</html>
+

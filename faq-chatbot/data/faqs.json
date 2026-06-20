@@ -1,0 +1,237 @@
+{
+  "faqs": [
+    {
+      "question": "What is your return policy?",
+      "answer": "Products can be returned within 30 days of delivery as long as they are unused and in original packaging. Start a return from your account or contact support."
+    },
+    {
+      "question": "How do I reset my password?",
+      "answer": "Click \"Forgot Password\" on the sign-in page, enter your email, and follow the instructions in the email to set a new password."
+    },
+    {
+      "question": "What payment methods are accepted?",
+      "answer": "We accept Visa, Mastercard, UPI, and PayPal. Some regions may offer additional methods at checkout."
+    },
+    {
+      "question": "How long does delivery take?",
+      "answer": "Standard delivery typically takes 3–5 business days, while express delivery can take 1–2 business days depending on your location."
+    },
+    {
+      "question": "Where can I track my order?",
+      "answer": "After your order ships, you’ll receive a tracking link by email. You can also view tracking status in your account under Orders."
+    },
+    {
+      "question": "Do you offer international shipping?",
+      "answer": "Yes, we offer select international shipping options. Availability, delivery times, and duties are shown during checkout."
+    },
+    {
+      "question": "Can I change or cancel my order?",
+      "answer": "If the order hasn’t shipped, we can usually make changes or cancel it. Contact support with your order number as soon as possible."
+    },
+    {
+      "question": "How do I apply a promo code?",
+      "answer": "Enter your promo code at checkout and click Apply. If the code is valid, the discount will be applied automatically."
+    },
+    {
+      "question": "Why was my payment declined?",
+      "answer": "Common reasons include insufficient funds, incorrect billing details, or bank restrictions. Try a different payment method or contact your bank."
+    },
+    {
+      "question": "Do you have a warranty?",
+      "answer": "Yes. Many products include a manufacturer warranty. Warranty length varies by product and is displayed on the product page."
+    },
+    {
+      "question": "What is your privacy policy?",
+      "answer": "We keep your personal information secure and use it only to provide the service, process orders, and improve user experience. For full details, see our Privacy Policy page."
+    },
+    {
+      "question": "How do I update my shipping address?",
+      "answer": "From your account, go to Profile → Addresses and update your shipping address. Changes apply to new orders; shipped orders can’t be modified."
+    },
+    {
+      "question": "Can I get a refund without returning the item?",
+      "answer": "In most cases, refunds require the item to be returned. Exceptions may be offered for damaged items or special promos. Contact support to confirm."
+    },
+    {
+      "question": "How do I contact support?",
+      "answer": "Use the Contact page on our website to send a message. Include your order number (if applicable) so we can help faster."
+    },
+    {
+      "question": "Do you offer bulk discounts?",
+      "answer": "Yes, bulk discounts may be available for teams and organizations. Contact sales with your requirements and we’ll provide options."
+    },
+    {
+      "question": "Are your products authentic?",
+      "answer": "We sell genuine products sourced through authorized channels. If you ever suspect an issue, contact support for verification."
+    },
+    {
+      "question": "I received a damaged item. What should I do?",
+      "answer": "If your item arrived damaged, contact support within 48 hours. Include photos of the damage and packaging so we can arrange a replacement or refund."
+    },
+    {
+      "question": "How do I request an invoice?",
+      "answer": "You can download or request an invoice from your account under Orders. For business invoices, contact support with your billing details."
+    },
+    {
+      "question": "What are your service hours?",
+      "answer": "Support is available Monday to Friday, 9 AM to 6 PM local time. Messages sent outside service hours will be answered the next business day."
+    },
+    {
+      "question": "Why is my tracking not updating?",
+      "answer": "Tracking updates may take 24–48 hours after shipment. If it hasn’t changed after that, contact support and share your tracking number."
+    },
+    {
+      "question": "Can I switch to express shipping after I place an order?",
+      "answer": "If the order hasn’t shipped, we may be able to upgrade shipping. Contact support immediately; fees may apply."
+    },
+    {
+      "question": "Do you store my card details?",
+      "answer": "For security, we do not store full card details on our servers. Payment is handled by secure payment providers."
+    },
+    {
+      "question": "How do I delete my account?",
+      "answer": "Go to Account Settings → Privacy → Delete Account. Confirm your request and we’ll process it. You may need to verify your email."
+    },
+    {
+      "question": "How does your chatbot choose the best answer?",
+      "answer": "The chatbot uses NLP preprocessing and TF-IDF cosine similarity to compare your question with stored FAQs, then returns the most relevant match above a confidence threshold."
+    },
+    {
+      "question": "The chatbot says it cannot find an answer. What now?",
+      "answer": "If confidence is low, we ask you to contact support. Provide details and we’ll help manually or update the FAQ dataset."
+    },
+    {
+      "question": "Is my chat history saved?",
+      "answer": "We store chat messages for analytics and quality improvements. You can request deletion by contacting support."
+    },
+    {
+      "question": "Can I export my chat transcript?",
+      "answer": "You can download your chat as a PDF from the chat interface. If the option is not available, contact support for assistance."
+    },
+    {
+      "question": "What languages do you support?",
+      "answer": "Our core system supports English FAQs. Additional languages can be added by expanding the dataset and preprocessing pipeline."
+    },
+    {
+      "question": "Do you support voice input?",
+      "answer": "Voice input may be available depending on your browser. If supported, use the microphone button in the chat interface."
+    },
+    {
+      "question": "How do I enable dark mode?",
+      "answer": "Use the dark mode toggle in the chat UI or site header. Your preference is saved for future visits."
+    },
+    {
+      "question": "Why does the website look different on mobile?",
+      "answer": "The UI is responsive and adapts layouts for smaller screens. If you notice any issues, contact support with your device model."
+    },
+    {
+      "question": "Can I use the chatbot without logging in?",
+      "answer": "Yes. You can ask questions anytime. Logging in helps us provide a more personalized experience and store chat history."
+    },
+    {
+      "question": "How do I create an account?",
+      "answer": "Use the Sign Up option to create an account. Enter your email, choose a password, and confirm your email when prompted."
+    },
+    {
+      "question": "I forgot my email for my account. What can I do?",
+      "answer": "Contact support with any details you remember. We can help verify ownership and recover access where possible."
+    },
+    {
+      "question": "How do refunds work?",
+      "answer": "Once approved, refunds are typically processed to your original payment method within 5–10 business days depending on your bank."
+    },
+    {
+      "question": "Are shipping charges refundable?",
+      "answer": "Shipping fees are generally not refundable unless the return is due to an error or damaged item."
+    },
+    {
+      "question": "Can I return a product purchased with a promo code?",
+      "answer": "Yes. Eligible items purchased with promo codes can be returned under the standard return policy."
+    },
+    {
+      "question": "How do I know if an item is eligible for return?",
+      "answer": "Eligibility depends on condition and timing. Items must be unused and within 30 days of delivery. If unsure, contact support."
+    },
+    {
+      "question": "What if I receive the wrong item?",
+      "answer": "Contact support immediately with your order number and photos if possible. We’ll arrange a replacement or refund."
+    },
+    {
+      "question": "Can I track multiple orders at once?",
+      "answer": "Yes. In your account, the Orders page lists all your orders with statuses and tracking information."
+    },
+    {
+      "question": "Do you offer free returns?",
+      "answer": "Return shipping may be covered for eligible returns depending on the reason for return. Check your order details or contact support."
+    },
+    {
+      "question": "How do I update my email address?",
+      "answer": "Go to Account Settings → Email. Update your email and confirm it using the verification link sent to your inbox."
+    },
+    {
+      "question": "How do I update my phone number?",
+      "answer": "Go to Account Settings → Phone. Enter the new number and verify it with the OTP sent to your device."
+    },
+    {
+      "question": "Why am I unable to sign in?",
+      "answer": "Common causes include incorrect credentials, expired password, or an unverified email. Try password reset and ensure your email is verified."
+    },
+    {
+      "question": "Can I change my username?",
+      "answer": "Usernames can sometimes be updated in Account Settings depending on availability. Contact support if you don’t see the option."
+    },
+    {
+      "question": "How do I unsubscribe from emails?",
+      "answer": "At the bottom of any email, click Unsubscribe. You can also adjust email preferences in your account settings."
+    },
+    {
+      "question": "What is UPI and how does it work?",
+      "answer": "UPI is a real-time payment method in supported regions. During checkout, select UPI and follow your bank app to complete payment."
+    },
+    {
+      "question": "How do PayPal payments work?",
+      "answer": "If you select PayPal, you’ll be redirected to PayPal to approve the payment. After approval, you’ll return to our site for confirmation."
+    },
+    {
+      "question": "How do I report a problem with my order?",
+      "answer": "Go to Contact and include your order number, what went wrong, and any photos if relevant. We’ll investigate and respond with next steps."
+    },
+    {
+      "question": "Do you support refunds for subscription cancellations?",
+      "answer": "Subscription refunds depend on billing cycles and provider rules. Contact support and we’ll check your eligibility."
+    },
+    {
+      "question": "How can I get help with troubleshooting?",
+      "answer": "Check the FAQs for common issues. If your problem isn’t listed, use the contact form and describe the issue and device details."
+    },
+    {
+      "question": "Why is my product not working?",
+      "answer": "Try basic steps: ensure correct setup, fully charge if applicable, and restart. If the issue persists, contact support for warranty troubleshooting."
+    },
+    {
+      "question": "How do I update the app or product firmware?",
+      "answer": "Follow the instructions on the product page or in your account. For supported devices, updates are provided through the app settings."
+    },
+    {
+      "question": "What should I do if I missed my delivery?",
+      "answer": "If delivery was missed, carriers typically attempt again or leave instructions. Check tracking details; if needed, contact support for rescheduling."
+    },
+    {
+      "question": "Can I choose my delivery time window?",
+      "answer": "Some locations support delivery time windows at checkout. If available, you can select a preferred window during ordering."
+    },
+    {
+      "question": "Do you provide installation services?",
+      "answer": "Installation services may be available for select products. Availability is shown on the product page or during checkout."
+    },
+    {
+      "question": "How do I request a replacement?",
+      "answer": "For defective or damaged items, request a replacement through support. Provide order number and condition details so we can process quickly."
+    },
+    {
+      "question": "Can I replace a product after it has been delivered?",
+      "answer": "Replacement eligibility depends on condition and timing. If within 30 days and the item is defective or damaged, contact support to arrange replacement."
+    }
+  ]
+}
+
